@@ -1,17 +1,28 @@
-# Whetstone
+<h1 align="center">Whetstone</h1>
 
-[![Latest Version on Packagist][ico-version]][link-packagist]
-[![Total Downloads][ico-total-downloads]][link-downloads]
-[![Total Downloads][ico-monthly-downloads]][link-downloads]
-[![Total Downloads][ico-daily-downloads]][link-downloads]
+<p align="center">
+  A Laravel package with console commands like <code>php artisan make</code> for generating self-defined PHP blank classes: <code>Helper</code>, <code>Presenter</code>, <code>Repository</code>, <code>Service</code> and <code>ViewComposer</code>.
+</p>
 
-A Laravel package with console commands like `php artisan make` for generating self-defined PHP blank classes as below:
+<p align="center">
+  <a href="#installation">Installation</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="#commands">Commands</a> ·
+  <a href="#testing">Testing</a> ·
+  <a href="#security">Security</a>
+</p>
 
-- Helper
-- Presenter
-- Repository
-- Service
-- ViewComposer
+<p align="center">
+  <a href="https://github.com/saberLiou/Whetstone/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/saberLiou/Whetstone/tests.yml?branch=master&label=CI&logo=github" alt="GitHub Actions CI" /></a>
+  <a href="https://packagist.org/packages/saberliou/whetstone"><img src="https://img.shields.io/packagist/dt/saberliou/whetstone" alt="Total Downloads" /></a>
+  <a href="https://packagist.org/packages/saberliou/whetstone"><img src="https://img.shields.io/packagist/v/saberliou/whetstone" alt="Latest Version on Packagist" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-main.svg" alt="License: MIT" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.php.net"><img src="https://img.shields.io/badge/PHP-7.2_%7C_7.3_%7C_7.4-777BB4?logo=php" alt="PHP 7.2 | 7.3 | 7.4" /></a>
+  <a href="https://laravel.com"><img src="https://img.shields.io/badge/Laravel-5.8-FF2D20?logo=laravel" alt="Laravel 5.8" /></a>
+</p>
 
 ## Installation
 
@@ -60,10 +71,3 @@ If you discover any security related issues, please email saberliou@gmail.com in
 ## License
 
 [MIT](LICENSE) © saberLiou
-
-[ico-version]: https://img.shields.io/packagist/v/saberliou/whetstone.svg
-[ico-total-downloads]: https://img.shields.io/packagist/dt/saberliou/whetstone.svg
-[ico-monthly-downloads]: https://img.shields.io/packagist/dm/saberliou/whetstone.svg
-[ico-daily-downloads]: https://img.shields.io/packagist/dd/saberliou/whetstone.svg
-[link-packagist]: https://packagist.org/packages/saberliou/whetstone
-[link-downloads]: https://packagist.org/packages/saberliou/whetstone
