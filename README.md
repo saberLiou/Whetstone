@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/saberLiou/Whetstone/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/saberLiou/Whetstone/tests.yml?branch=master&label=CI&logo=github" alt="GitHub Actions CI" /></a>
+  <a href="https://github.com/saberLiou/Whetstone/actions/workflows/tests.yml"><img src="https://github.com/saberLiou/Whetstone/actions/workflows/tests.yml/badge.svg" alt="GitHub Actions" /></a>
   <a href="https://packagist.org/packages/saberliou/whetstone"><img src="https://img.shields.io/packagist/dt/saberliou/whetstone" alt="Total Downloads" /></a>
-  <a href="https://packagist.org/packages/saberliou/whetstone"><img src="https://img.shields.io/packagist/v/saberliou/whetstone" alt="Latest Version on Packagist" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-main.svg" alt="License: MIT" /></a>
+  <a href="https://packagist.org/packages/saberliou/whetstone"><img src="https://img.shields.io/packagist/v/saberliou/whetstone" alt="Latest Stable Version" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/packagist/l/saberliou/whetstone" alt="License" /></a>
 </p>
 
 <p align="center">
